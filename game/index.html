@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embermere — Last Light at the Dock</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23e4572e'/%3E%3Cpath d='M2 16h28a14 14 0 0 1-28 0z' fill='%23fdf6e3'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; background: #101826; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: min(100vw, calc(100vh * 16 / 9)); }
+  canvas { display: block; width: 100%; height: auto; outline: none; cursor: pointer;
+           box-shadow: 0 18px 60px rgba(0,0,0,0.55); }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" tabindex="0"
+    aria-label="Embermere fishing game. Hold space to charge a cast, release to cast, strike when the bobber plunges, hold to reel and release on surges."></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
